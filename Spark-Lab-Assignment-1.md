@@ -1,10 +1,9 @@
                                              Module2-Spark Lab Assignment-1
 
-Name – Aravind Sheri, Class ID – 18
+Name – Aravind Sheri, Class ID – 18, Team - 6
 
 
-Name – Durgam Dileep, Class ID – 03
-Team – 06
+Name – Durgam Dileep, Class ID – 03 Team – 06
 
 1.	Apache Spark MapReduce Algorithm for Finding mutual friends between users for the better search and save the time.
 
