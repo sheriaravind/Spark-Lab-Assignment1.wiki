@@ -1,4 +1,4 @@
-                                              ** Module2-Spark Lab Assignment-1**
+                                             Module2-Spark Lab Assignment-1
 
 Name – Aravind Sheri, Class ID – 18
 Name – Durgam Dileep, Class ID – 03
@@ -12,16 +12,15 @@ Inputs: Input is given as a text file which consists of the data of the users an
 
 Screenshots:
 Input 1:
-
- 
+![](https://raw.githubusercontent.com/sheriaravind/Spark-Lab-Assignment1/master/Source/Screenshots/Mutual%20Friends/Input1.PNG)
 
 Input 2: 
-
+![](https://raw.githubusercontent.com/sheriaravind/Spark-Lab-Assignment1/master/Source/Screenshots/Mutual%20Friends/Input2.PNG)
  
 Code:
-
+![](https://raw.githubusercontent.com/sheriaravind/Spark-Lab-Assignment1/master/Source/Screenshots/Mutual%20Friends/Code1.PNG)
  
- 
+![](https://raw.githubusercontent.com/sheriaravind/Spark-Lab-Assignment1/master/Source/Screenshots/Mutual%20Friends/Code2.PNG)
 
 Code Walk Through:
 
@@ -36,11 +35,11 @@ Code Walk Through:
 Output Screenshots:
 Output1:
 
- 
+ ![](https://raw.githubusercontent.com/sheriaravind/Spark-Lab-Assignment1/master/Source/Screenshots/Mutual%20Friends/Output1.PNG)
 
 Output2:
 
- 
+ ![](https://raw.githubusercontent.com/sheriaravind/Spark-Lab-Assignment1/master/Source/Screenshots/Mutual%20Friends/Output2.PNG)
 
 Conclusion:
 The output consists of the users and the mutual friends between them. The input is given in numbers and the letters.
