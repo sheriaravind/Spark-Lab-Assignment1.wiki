@@ -54,81 +54,79 @@ WorldCupMatches.txt - To load the data into Spark RDD and perform the queries.
 Screenshots:
 
 Code:
-
- 
- 
- 
- 
- 
+![](https://raw.githubusercontent.com/sheriaravind/Spark-Lab-Assignment1/master/Source/Screenshots/Dataframes/Code1.PNG)
+![](https://raw.githubusercontent.com/sheriaravind/Spark-Lab-Assignment1/master/Source/Screenshots/Dataframes/Code2.PNG)
+![](https://raw.githubusercontent.com/sheriaravind/Spark-Lab-Assignment1/master/Source/Screenshots/Dataframes/Code3.PNG) 
+![](https://raw.githubusercontent.com/sheriaravind/Spark-Lab-Assignment1/master/Source/Screenshots/Dataframes/Code4.PNG) 
+![](https://raw.githubusercontent.com/sheriaravind/Spark-Lab-Assignment1/master/Source/Screenshots/Dataframes/Code5.PNG) 
 Code Walkthrough:
 •	CSV file is used to load the data into Spark Data Frames and Text file is used to load the data into Spark RDD.
 •	The schema for the data frames is created using the header of the CSV file and same are used as the column names and fetch the data.
 •	Schema is created for the Spark RDD as a string and split the string and assign the column names for the data.
 •	Queries are performed on both the data and compared.
 Load The data and Visualize the data loaded into the table for both Data Frames and RDD:
- 
-
- 
+ ![](https://raw.githubusercontent.com/sheriaravind/Spark-Lab-Assignment1/master/Source/Screenshots/Dataframes/Load_Data.PNG)
+![](https://raw.githubusercontent.com/sheriaravind/Spark-Lab-Assignment1/master/Source/Screenshots/Dataframes/Select_D.PNG)
+![](https://raw.githubusercontent.com/sheriaravind/Spark-Lab-Assignment1/master/Source/Screenshots/Dataframes/Select_RDD.PNG)
  
 Query – 1: Filtering the Home Teams that scored goals greater than 2.
 Filtering in Data Frames:
- 
+ ![](https://raw.githubusercontent.com/sheriaravind/Spark-Lab-Assignment1/master/Source/Screenshots/Dataframes/Filtering_D.PNG)
 
 Filtering in RDD:
- 
-
+ ![](https://raw.githubusercontent.com/sheriaravind/Spark-Lab-Assignment1/master/Source/Screenshots/Dataframes/Filtering_RDD.PNG)
 
 Query - 2: Correlated Sub Query:
 
 Correlated in Data Frames:
 
- 
+ ![](https://raw.githubusercontent.com/sheriaravind/Spark-Lab-Assignment1/master/Source/Screenshots/Dataframes/Correlated_D.PNG)
 
 Correlated in RDD:
 
- 
+ ![](https://raw.githubusercontent.com/sheriaravind/Spark-Lab-Assignment1/master/Source/Screenshots/Dataframes/Correlated_RDD.PNG)
  
 
 
 Query – 3: Left Outer Join:
 
 Left Outer Join in Data frames:
- 
+ ![](https://raw.githubusercontent.com/sheriaravind/Spark-Lab-Assignment1/master/Source/Screenshots/Dataframes/Left_Outer_Join_D.PNG)
 
 Left Outer Join in RDD:
- 
+ ![](https://raw.githubusercontent.com/sheriaravind/Spark-Lab-Assignment1/master/Source/Screenshots/Dataframes/Left_Outer_Join_RDD.PNG)
 
 
 Query -4: Pattern Recognition for the teams reached the stage final:
 Pattern in both Data Frames and RDD:
- 
+ ![](https://raw.githubusercontent.com/sheriaravind/Spark-Lab-Assignment1/master/Source/Screenshots/Dataframes/Pattern.PNG)
 
 Query – 5:  Right Join on the tables.
 Right Join on Data Frame:
- 
+ ![](https://raw.githubusercontent.com/sheriaravind/Spark-Lab-Assignment1/master/Source/Screenshots/Dataframes/Right_Join_D.PNG)
 Right Join on RDD:
- 
+ ![](https://raw.githubusercontent.com/sheriaravind/Spark-Lab-Assignment1/master/Source/Screenshots/Dataframes/Right_Join_RDD.PNG)
 Query -6: Exists of a Sub Query:
 Exists in Data Frames:
- 
+ ![](https://raw.githubusercontent.com/sheriaravind/Spark-Lab-Assignment1/master/Source/Screenshots/Dataframes/Exists_D.PNG)
 Exists in RDD:
- 
+ ![](https://raw.githubusercontent.com/sheriaravind/Spark-Lab-Assignment1/master/Source/Screenshots/Dataframes/Exixts_RDD.PNG)
 Query -7: Upper Case of column Values:
 Upper Case in Data Frames:
- 
+ ![](https://raw.githubusercontent.com/sheriaravind/Spark-Lab-Assignment1/master/Source/Screenshots/Dataframes/Upper_D.PNG)
 Upper Case in RDD:
- 
+ ![](https://raw.githubusercontent.com/sheriaravind/Spark-Lab-Assignment1/master/Source/Screenshots/Dataframes/Upper_RDD.PNG)
 
 Query-8: Average:
 Average – Data Frames
- 
+ ![](https://raw.githubusercontent.com/sheriaravind/Spark-Lab-Assignment1/master/Source/Screenshots/Dataframes/Average_D.PNG)
 Average – RDD
- 
+ ![](https://raw.githubusercontent.com/sheriaravind/Spark-Lab-Assignment1/master/Source/Screenshots/Dataframes/Average_RDD.PNG)
 Query – 9: Distinct Elements Count:
- 
+ ![](https://raw.githubusercontent.com/sheriaravind/Spark-Lab-Assignment1/master/Source/Screenshots/Dataframes/Distinct.PNG)
 Query – 10: Union of two tables:
 Union – Data Frames
- 
+ ![](https://raw.githubusercontent.com/sheriaravind/Spark-Lab-Assignment1/master/Source/Screenshots/Dataframes/Union_D.PNG)
 
 Union RDD:
- 
+ ![](https://raw.githubusercontent.com/sheriaravind/Spark-Lab-Assignment1/master/Source/Screenshots/Dataframes/Union_RDD.PNG)
